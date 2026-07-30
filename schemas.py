@@ -35,3 +35,16 @@ class ServiceRequestCreate(BaseModel):
     phone: str
     car_model: str
     service_date: date
+class SignupRequest(BaseModel):
+    name: str
+    email: EmailStr
+    password: str
+
+
+# =========================================================
+# LOGIN
+# =========================================================
+
+class LoginRequest(BaseModel):
+    email: EmailStr
+    password: str
